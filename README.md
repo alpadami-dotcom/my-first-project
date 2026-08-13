@@ -1,6 +1,6 @@
 # My First Project
 
-This is my firts project with Claude Code.
+This is my first project with Claude Code.
 
 ## Features
 - Simple and clean
